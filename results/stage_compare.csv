@@ -1,0 +1,6 @@
+set,n,qrs_median_ms,pct_ge110,called_NORM,called_IVB,called_RBBB,called_LBBB
+real IVB QRS>=110,77,124,100,4,55,16,26
+Stage 1 rule s=1.5 fc=25,300,124,96,25,69,3,3
+Stage 2 CVAE IVB @125 ms,300,120,68,6,75,5,13
+real IVB QRS<110 (val),70,84,0,13,81,1,4
+Stage 2 CVAE IVB @85 ms,300,96,27,11,74,9,6

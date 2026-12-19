@@ -1,0 +1,26 @@
+[
+ {
+  "set": "real IVB (test)",
+  "n": 273,
+  "called_IVB": 89.0,
+  "qrs_median_ms": 76.0
+ },
+ {
+  "set": "real non-IVB (test)",
+  "n": 3298,
+  "called_IVB": 10.6,
+  "qrs_median_ms": 76.0
+ },
+ {
+  "set": "S1 textbook",
+  "n": 300,
+  "called_IVB": 23.3,
+  "qrs_median_ms": 116.0
+ },
+ {
+  "set": "S2 cVAE",
+  "n": 300,
+  "called_IVB": 81.0,
+  "qrs_median_ms": 84.0
+ }
+]

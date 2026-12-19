@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+wfdb
+neurokit2
+scikit-learn
+torch   # for an RTX 5060 (Blackwell) install a CUDA 12.8+ build, see README
